@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Syne:wght@700;800&display=swap");
+
+.sj {
+  --green: #4f9a77;
+  font-family: "Outfit", system-ui, sans-serif;
+  background: #fafafa;
+  color: #1c1c1c;
+  padding: 48px 24px 64px;
+}
+.sj__note { text-align: center; font-size: 22px; margin: 0 0 24px; }
+.sj__inner { max-width: 840px; margin: 0 auto; }
+.sj__eyebrow { font-size: 15px; font-weight: 500; margin: 0 0 14px; }
+.sj__heading {
+  font-family: "Syne", "Outfit", sans-serif;
+  font-weight: 800;
+  font-size: 26px;
+  margin: 0 0 40px;
+}
+.sj__heading .g { color: var(--green); }
+
+.sj__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 26px 22px;
+  padding-top: 40px; /* room for overflowing illustration */
+}
+.sj .jc__title { font-family: "Syne", "Outfit", sans-serif; }
+
+@media (max-width: 760px) {
+  .sj__grid { grid-template-columns: 1fr; gap: 72px; }
+}
