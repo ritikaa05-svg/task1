@@ -52,6 +52,6 @@ export const journeyItems: JourneyItem[] = [
     image: "/images/achieve.png",
     width: 1272,
     height: 802,
-    imageClass: "w-full",
+    imageClass: "w-full lg:w-[108%]",
   },
 ];
